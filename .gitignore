@@ -1,0 +1,14 @@
+.env
+.venv/
+.vs/
+.idea/
+.vscode/
+
+__pycache__/
+*.pyc
+
+bin/
+obj/
+
+*.user
+*.suo

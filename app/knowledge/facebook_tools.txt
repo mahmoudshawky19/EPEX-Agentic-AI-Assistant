@@ -1,0 +1,146 @@
+EPEX Facebook Tools
+
+Facebook Session
+
+Tool: FacebookSession
+Purpose: Manage or use a Facebook authenticated session.
+
+Facebook Pages
+
+Tool: FacebookPages
+Purpose: Work with Facebook pages.
+
+Facebook Groups
+
+Tool: FacebookGroups
+Purpose: Work with Facebook groups.
+
+Facebook Joined Groups
+
+Tool: FacebookJoinedGroups
+Purpose: Retrieve groups associated with the authenticated account.
+
+Facebook Chats
+
+Tool: FacebookChats
+Purpose: Work with Facebook chat conversations.
+
+Facebook Followed Pages
+
+Tool: FacebookFollowedPages
+Purpose: Retrieve pages followed by a Facebook account.
+
+Facebook Friends
+
+Tool: FacebookFriends
+Purpose: Extract or retrieve Facebook friends.
+
+Facebook Reactors
+
+Tool: FacebookReactors
+Purpose: Extract users who reacted to Facebook content.
+
+Facebook Comments
+
+Tool: FacebookComments
+Purpose: Extract comments from Facebook posts.
+
+Facebook Group Members
+
+Tool: FacebookGroupMembers
+Purpose: Extract members of a Facebook group.
+
+Facebook Posts
+
+Tool: FacebookPosts
+Purpose: Extract Facebook posts.
+
+Facebook Add Friends
+
+Tool: FacebookAddFriends
+Purpose: Automate adding Facebook friends.
+
+Facebook Page Followers
+
+Tool: FacebookPageFollower
+Purpose: Work with followers of a Facebook page.
+
+Facebook Make Comment
+
+Tool: FacebookMakeComment
+Purpose: Publish comments on Facebook content.
+
+Facebook URL To ID
+
+Tool: FacebookUrlToId
+Purpose: Convert a Facebook URL to an internal Facebook identifier.
+
+Facebook Group Leave
+
+Tool: FacebookGroupLeave
+Purpose: Leave a Facebook group.
+
+Facebook Group Join
+
+Tool: FacebookGroupJoin
+Purpose: Join a Facebook group.
+
+Facebook Delete All Posts
+
+Tool: FacebookDeleteAllPosts
+Purpose: Delete Facebook posts.
+
+Facebook Post To Groups
+
+Tool: FacebookPostToGroups
+Purpose: Publish content to Facebook groups.
+
+Facebook Post To All
+
+Tool: FacebookPostToAll
+Purpose: Publish content across supported Facebook destinations.
+
+Facebook Comments Analyzer
+
+Tool: FacebookCommentsAnalyzer
+Purpose: Analyze Facebook comments.
+
+Facebook Worst Interactions Posts
+
+Tool: FacebookWorstInteractionsPosts
+Purpose: Analyze posts with poor interaction performance.
+
+Facebook Biggest Interactions Posts
+
+Tool: FacebookBiggestInteractionsPosts
+Purpose: Identify posts with high interaction.
+
+Facebook Reviews Extractor
+
+Tool: FacebookReviewsExtractor
+Purpose: Extract Facebook reviews.
+
+Facebook Hashtag Posts Extractor
+
+Tool: FacebookHashtagPostsExtractor
+Purpose: Extract posts associated with hashtags.
+
+Facebook Bulk Comments Extractor
+
+Tool: FacebookBulkCommentsExtractor
+Purpose: Extract comments in bulk.
+
+Facebook Send Message
+
+Tool: FacebookSendMessage
+Purpose: Send Facebook messages.
+
+Facebook Send Message Excel
+
+Tool: FacebookSendMessageExcel
+Purpose: Send Facebook messages using recipients from Excel.
+
+Facebook Bulk Posting
+
+Tool: FacebookBulkPosting
+Purpose: Automate bulk Facebook posting.

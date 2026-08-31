@@ -1,0 +1,17 @@
+EPEX Platform
+
+EPEX is an automation platform that provides tools for social media
+automation, data extraction, messaging, analytics, and marketing workflows.
+
+The platform supports multiple services including Facebook, Instagram,
+X, Telegram, WhatsApp, LinkedIn, Google Maps, and websites.
+
+Users can select tools based on the platform and the task they want
+to perform.
+
+The platform contains extraction tools, automation tools, messaging
+tools, analytics tools, session management tools, and data processing
+tools.
+
+Tools may require an authenticated session depending on the platform
+and operation.

@@ -1,0 +1,91 @@
+EPEX Instagram Tools
+
+Instagram Session
+
+Tool: InstagramSession
+Purpose: Manage or use an Instagram authenticated session.
+
+Extract Instagram Followers
+
+Tool: ExtractInstagramFollowers
+Purpose: Extract followers from an Instagram account.
+
+Extract Instagram Followings
+
+Tool: ExtractInstagramFollowings
+Purpose: Extract accounts followed by an Instagram account.
+
+Extract Instagram Posts
+
+Tool: ExtractInstagramPosts
+Purpose: Extract posts from an Instagram account.
+
+Extract Instagram Location
+
+Tool: ExtractInstagramLocation
+Purpose: Extract Instagram content associated with a location.
+
+Extract Instagram Messages
+
+Tool: ExtractInstagramMessages
+Purpose: Extract Instagram messages.
+
+Extract Instagram Hashtag
+
+Tool: ExtractInstagramHashtag
+Purpose: Extract Instagram content associated with hashtags.
+
+Delete Instagram Posts
+
+Tool: DeleteInstagramPosts
+Purpose: Delete Instagram posts.
+
+Instagram Follow By Excel
+
+Tool: InstagramFollowByExcel
+Purpose: Automate Instagram follow operations using data from Excel.
+
+Instagram UnFollow
+
+Tool: InstagramUnFollow
+Purpose: Automate Instagram unfollow operations.
+
+Extract Instagram Comments
+
+Tool: ExtractInstagramComments
+Purpose: Extract comments from Instagram content.
+
+Extract Instagram Accounts Details
+
+Tool: ExtractInstagramAccountsDetails
+Purpose: Extract account details from Instagram accounts.
+
+Instagram Send Messages
+
+Tool: InstagramSendMessages
+Purpose: Send Instagram messages.
+
+Extract Instagram Biggest Interactions
+
+Tool: ExtractInstagramBiggestInteractions
+Purpose: Analyze Instagram content with high interaction.
+
+Extract Instagram Worst Interactions
+
+Tool: ExtractInstagramWorstInteractions
+Purpose: Analyze Instagram content with poor interaction.
+
+Instagram Comment
+
+Tool: InstagramComment
+Purpose: Publish comments on Instagram content.
+
+Instagram Session Creator
+
+Tool: InstagramSessionCreator
+Purpose: Create an Instagram authenticated session.
+
+Instagram Parallel Send Messages
+
+Tool: InstagramParallelSendMessages
+Purpose: Send Instagram messages using parallel messaging workflows.

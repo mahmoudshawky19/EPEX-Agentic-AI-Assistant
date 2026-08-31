@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+langchain
+langchain-groq
+langgraph
+langchain-community
+qdrant-client
+tavily-python
+langsmith

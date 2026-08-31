@@ -1,0 +1,106 @@
+EPEX Telegram Tools
+
+Telegram Extractor
+
+Tool: TelegramExtractor
+Purpose: Extract Telegram data.
+
+Telegram Session Creator
+
+Tool: TelegramSessionCreator
+Purpose: Create a Telegram authenticated session.
+
+Telegram Links Extractor
+
+Tool: TelegramLinksExtractor
+Purpose: Extract links from Telegram content.
+
+Telegram Contacts Extractor
+
+Tool: TelegramContactsExtractor
+Purpose: Extract Telegram contacts.
+
+Telegram Group Members Adder
+
+Tool: TelegramGroupMembersAdder
+Purpose: Add members to Telegram groups.
+
+Telegram Invite Members
+
+Tool: TelegramInviteMembers
+Purpose: Invite members to Telegram groups.
+
+Telegram Bots Detector
+
+Tool: TelegramBotsDetector
+Purpose: Detect bots in Telegram groups or conversations.
+
+Telegram Hashtags Analyzer
+
+Tool: TelegramHashtagsAnalyzer
+Purpose: Analyze hashtags in Telegram content.
+
+Telegram Common Members
+
+Tool: TelegramCommonMembers
+Purpose: Identify members shared between Telegram groups.
+
+Telegram Messages Extractor
+
+Tool: TelegramMessagesExtractor
+Purpose: Extract Telegram messages.
+
+Telegram Group Messenger
+
+Tool: TelegramGroupMessenger
+Purpose: Send messages to Telegram groups.
+
+Telegram Messenger
+
+Tool: TelegramMessenger
+Purpose: Send Telegram messages.
+
+Telegram Excel Messenger
+
+Tool: TelegramExcelMessenger
+Purpose: Send Telegram messages using recipients from Excel.
+
+Telegram Message Searcher
+
+Tool: TelegramMessageSearcher
+Purpose: Search Telegram messages.
+
+Telegram Transcript Bot
+
+Tool: TelegramTranscriptBot
+Purpose: Process or transcribe Telegram content.
+
+Telegram User Scraper
+
+Tool: TelegramUserScraper
+Purpose: Extract Telegram user information.
+
+Telegram Reaction Analyzer
+
+Tool: TelegramReactionAnalyzer
+Purpose: Analyze reactions to Telegram content.
+
+Telegram Group Members
+
+Tool: TelegramGroupMembers
+Purpose: Extract Telegram group members.
+
+Telegram Group Members All
+
+Tool: TelegramGroupMembersAll
+Purpose: Extract Telegram group members using an extended extraction workflow.
+
+Telegram Chat
+
+Tool: TelegramChat
+Purpose: Work with Telegram chats.
+
+Telegram Web Message Sender
+
+Tool: TelegramWebMessageSender
+Purpose: Send Telegram messages through a web-based workflow.

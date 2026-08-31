@@ -1,0 +1,161 @@
+EPEX X Tools
+
+X Session
+
+Tool: XSession
+Purpose: Manage or use an authenticated X session.
+
+Extract X Posts
+
+Tool: ExtractXPosts
+Purpose: Extract posts from X accounts.
+
+X Community Search
+
+Tool: XCommunitySearch
+Purpose: Search X communities.
+
+X Trending Now
+
+Tool: XTrendingNow
+Purpose: Retrieve current trending information from X.
+
+X Quota Poster
+
+Tool: XQuotaPoster
+Purpose: Perform X posting operations while working with posting quotas.
+
+X Community Tweet Interactions
+
+Tool: XCommunityTweetInteractions
+Purpose: Analyze tweet interactions within X communities.
+
+Delete Tweets
+
+Tool: DeleteTweets
+Purpose: Delete tweets.
+
+X Repost
+
+Tool: XRepost
+Purpose: Repost content on X.
+
+X Comment Mention
+
+Tool: XCommentMention
+Purpose: Create comments or mentions on X.
+
+X Follow By Excel
+
+Tool: XFollowByExcel
+Purpose: Automate X follow operations using Excel data.
+
+X UnFollow
+
+Tool: XUnFollow
+Purpose: Automate X unfollow operations.
+
+X Posting
+
+Tool: XPosting
+Purpose: Publish posts on X.
+
+X Tweet Analytics
+
+Tool: XTweetAnalytics
+Purpose: Analyze tweet performance and interactions.
+
+X Tweet Worst Posts
+
+Tool: XTweetWorstPosts
+Purpose: Identify X posts with poor performance.
+
+X Multi Mention
+
+Tool: XMultiMention
+Purpose: Perform multiple mention operations on X.
+
+X Retweets
+
+Tool: XRetweets
+Purpose: Work with X retweets.
+
+X Following
+
+Tool: XFollowing
+Purpose: Retrieve or work with accounts followed on X.
+
+X Verified Followers
+
+Tool: XVerifiedFollowers
+Purpose: Work with verified followers on X.
+
+X Tweet Links
+
+Tool: XTweetLinks
+Purpose: Extract links associated with X tweets.
+
+X Tweet Interactions
+
+Tool: XTweetInteractions
+Purpose: Analyze interactions on X tweets.
+
+Extract Users From Trend
+
+Tool: ExtractUsersFromTrend
+Purpose: Extract users associated with X trends.
+
+X Trend People
+
+Tool: XTrendPeople
+Purpose: Work with people associated with X trends.
+
+Extract X Community Members
+
+Tool: ExtractXCommunityMembers
+Purpose: Extract members of X communities.
+
+X People Search
+
+Tool: XPeopleSearch
+Purpose: Search for people on X.
+
+X Worst Tweets Analysis
+
+Tool: XWorstTweetsAnalysis
+Purpose: Analyze tweets with poor performance.
+
+X Accounts Analysis
+
+Tool: XAccountsAnalysis
+Purpose: Analyze X accounts.
+
+X Time Based Analytics
+
+Tool: XTimeBasedAnalytics
+Purpose: Analyze X activity based on time periods.
+
+X Tweet Reply Analyzer
+
+Tool: XTweetReplyAnalyzer
+Purpose: Analyze replies to X tweets.
+
+X Account Watcher
+
+Tool: XAccountWatcher
+Purpose: Monitor an X account.
+
+X Trend Top Users
+
+Tool: XTrendTopUsers
+Purpose: Identify top users associated with X trends.
+
+X Community
+
+Tool: XCommunity
+Purpose: Work with X communities.
+
+X Session Creator
+
+Tool: XSessionCreator
+Purpose: Create an authenticated X session.

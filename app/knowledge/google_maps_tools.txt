@@ -1,0 +1,16 @@
+EPEX Google Maps Tools
+
+Google Maps Extractor
+
+Tool: GoogleMapsExtractor
+Purpose: Extract business information from Google Maps.
+
+Google Maps Details Extractor
+
+Tool: GoogleMapsDetailsExtractor
+Purpose: Extract detailed information about Google Maps businesses.
+
+Google Reviews Extractor
+
+Tool: GoogleReviewsExtractor
+Purpose: Extract reviews associated with Google Maps businesses.
